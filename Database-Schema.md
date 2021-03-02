@@ -1,5 +1,5 @@
 # Database Schema for mySampler
-![image](https://user-images.githubusercontent.com/71041585/109720697-a4b36400-7b67-11eb-9f03-870c5e0f5fd2.png)
+![image](https://user-images.githubusercontent.com/71041585/109723577-7fc0f000-7b6b-11eb-9b6e-0df2582b135e.png)
 
 ### Users
 | Column Name | Data Type | Constraints      |
