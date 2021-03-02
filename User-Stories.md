@@ -101,7 +101,9 @@
        * I will be prompted to change or delete sample
      * Given I have opted to change sample
        * When prompted by select file
-       * The new sample will take place of the old sample 
+       * The new sample will take place of the old sample
+   * ### change/delete samples
+     #### Questions  
 
      
 
