@@ -77,5 +77,33 @@
          4. Add/remove the second demo user as a friend
          5. Bonus: message the second demo user 
          6. None of the above states will save 
-      
+## Samples
+   * ### Load samples
+     #### As an authorized user, I want to be able to use audio data within the sampler.
+     ##### Questions
+     * Where does a user upload a sample?
+       * from the sampler page 
+     * How does a user upload a sample?
+       * Click on any one of the eight sample pads and select a .wav or .mp3 file. 
+     * How will I know my upload is successful?
+       * The pad will highlight red when sample is loaded and the corresponding sequence row will become enabled. 
+     * Can I change my sample? 
+       * a user will be able to replace samples, and delete samples.
+     ##### Acceptance Criteria
+     * Given I am a logged in user
+       * when I click one of the pads to load a sample
+       * I will be prompted to select a .wav or .mp3 for upload
+     * Given I am a user who has uploaded a file
+       * I can expect to be able to see the pad turn red
+       * I can also expect the corresponding row in the sequencer to be clickable
+     * Given I have a sample loaded
+       * when I select again
+       * I will be prompted to change or delete sample
+     * Given I have opted to change sample
+       * When prompted by select file
+       * The new sample will take place of the old sample 
+
+     
+
+        
           
