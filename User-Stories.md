@@ -90,21 +90,85 @@
      * Can I change my sample? 
        * a user will be able to replace samples, and delete samples.
      ##### Acceptance Criteria
-     * Given I am a logged in user
-       * when I click one of the pads to load a sample
-       * I will be prompted to select a .wav or .mp3 for upload
-     * Given I am a user who has uploaded a file
-       * I can expect to be able to see the pad turn red
-       * I can also expect the corresponding row in the sequencer to be clickable
-     * Given I have a sample loaded
-       * when I select again
-       * I will be prompted to change or delete sample
-     * Given I have opted to change sample
-       * When prompted by select file
-       * The new sample will take place of the old sample
-   * ### change/delete samples
-     #### Questions  
-
+     1. Given I am a logged in user
+        * when I click one of the pads to load a sample
+        * I will be prompted to select a .wav or .mp3 for upload
+     2. Given I am a user who has uploaded a file
+        * I can expect to be able to see the pad turn red
+        * I can also expect the corresponding row in the sequencer to be clickable
+     3. Given I have a sample loaded
+        * when I select again
+        * I will be prompted to change or delete sample
+   * #### change/delete samples
+     ##### Questions  
+     * How can I change a sample? 
+       * A user can hover over click the option to upload a new sample to replace the old one.
+     * How can I remove the sample?
+       * A user can hover over and click the option to remove the sample from play. 
+     ##### Acceptance criteria
+     1. Given I am a user who wants to change the loaded sample
+        * when I hover over the sample pad
+        * a box will display an option to replace the sample
+     2. Given that I am a user who wants to delete a loaded sample
+        * when I hover over the sample pad
+        * a box will display an option to delete the sample 
+## Sequence
+   * ### Load Sequence 
+     #### As an authorized user I want to be able to arrange my samples in a sequence.
+     ##### Questions
+     * How can I load a sequence? 
+       * from a drop down a user will be able to select from preset sequences
+     * Will there be predefined sequences? 
+       * Yes
+     ##### Acceptance criteria
+     1. Given I am a logged in user
+        * When I select a piece of sequence data
+        * It will load the state of the sequence 
+     2. Given I am a a logged in user who hasnt made any sequences yet
+        * when I open the drop down to see the sequences
+        * I will see a few preset sequences to choose from
+   * ### Save Sequence
+     #### As an authorized user, I want to be able to save sequences that I have made. 
+     ##### questions
+     * How can I make a sequence? 
+       * click any button in the grid to set state to play. 
+     * How can I Save the sequence data? 
+       * Click save and add a title to the sequence
+     * How do I access my new saved sequence? 
+       * select from the sequence drop down
+     ##### acceptance criteria 
+     1. Given I am a logged in user, 
+        * I can make changes to a sequence
+     2. Given I have made changes to a sequence
+        * when I hit save
+        * a put request will modify the existing data, or a new sequence data will be made.
+     3. Given I have made just saved my sequence
+        * saved sequences will be shown in drop down for later use.
+## Friends
+   * ### Find friend
+     #### when I search for my friend Ill be able to find them
+     ##### Questions
+     * How can I find my friend? 
+       Search for them in the search bar or enter their username as a param in url
+   * ### Add friend
+     #### When an authorized user goes to a different profile, I will be able to add them as my friend. 
+     ##### Questions
+     * How do I add a friend? 
+       * I go to their profile and add them
+   * ### profile activity
+     #### when I go to my friends profile ill be able to see all the samplers theyve made public
+     ##### Questions
+     * When I go to my friends page can I play their samplers and sequences? 
+       * Yes
+     * Will I be able to see ALL of their Samplers and sequences? 
+       * only if that user has listed them publicly 
+   * ### remove friend 
+     #### user will be able to remove friends
+* ## Effects
+* ## Bonus: messaging 
+   
+  
+     
      
 
         
