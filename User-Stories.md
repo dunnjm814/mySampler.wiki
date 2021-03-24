@@ -164,7 +164,7 @@
        * only if that user has listed them publicly 
    * ### remove friend 
      #### user will be able to remove friends
-* ## Effects
+* ## Profile
 * ## Bonus: messaging 
    
   
