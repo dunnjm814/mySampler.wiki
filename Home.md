@@ -1,3 +1,6 @@
+![Main](https://user-images.githubusercontent.com/71041585/113949413-0fd60300-97c4-11eb-98cf-564f3e3cec5f.png)
+
+
 Welcome to the mySampler wiki!
 
 
